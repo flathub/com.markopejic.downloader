@@ -66,8 +66,10 @@
             ],
             "sources": [
                 {
-                    "type": "dir",
-                    "path": "."
+                    "type": "git",
+                    "url": "https://github.com/markop404/media-downloader",
+                    "tag": "v6.0.0",
+                    "commit": "732a9f1f1772ee5e88cfcd63b678b9d33f8b665c"
                 }
             ]
         }

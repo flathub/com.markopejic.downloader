@@ -55,8 +55,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/markop404/media-downloader",
-                    "tag": "v6.0.1",
-                    "commit": "da502de971376e3b1d0049993e312f3174fecb48"
+                    "commit": "7a1740983cc4ee0bc23383c78bfd4c860694017d"
                 }
             ]
         }
